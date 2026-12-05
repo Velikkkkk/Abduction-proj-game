@@ -1,3 +1,12 @@
+/*
+ * Project: Happiest Day
+ * Author: Elizaveta Gamerova
+ *
+ * Description:
+ * Declares the MainGame class.
+ * Manages game state, player choices, locations,
+ * inventory interactions, and story progression.
+ */
 
 #ifndef MAINGAME_H
 #define MAINGAME_H
