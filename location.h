@@ -1,3 +1,17 @@
+/*
+ * Project: Happiest Day
+ * Author: Elizaveta Gamerova
+ *
+ * Description:
+ * Declares the abstract Location class
+ * and its derived Forest and Booth classes.
+ * Provides a common interface for displaying
+ * location names.
+ *
+ * Concepts:
+ * Abstract Classes, Inheritance, Polymorphism
+ */
+
 #ifndef LOCATION_H
 #define LOCATION_H
 
