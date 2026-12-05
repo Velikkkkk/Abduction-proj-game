@@ -1,18 +1,25 @@
 #include "Player.h"
 #include <iostream>
 
+// GET PLAYER HP
 int Player::getHP() const {
     return hp;
 }
 
-// ADD ITEM TO INVENTORY
+// HEALTH SYSTEM
+// Decreases HP by 1, but never below 0.
+void Player::loseHP() {
+    if (hp > 0) {
+        hp--;
+    }
+}
 
+// ADD ITEM TO INVENTORY
 void Player::addItem(const string& item) {
     inventory.push_back(item);
 }
 
 // REMOVE ITEM FROM INVENTORY
-
 void Player::removeItem(const string& item) {
     for (size_t i = 0; i < inventory.size(); i++) {
         if (inventory[i] == item) {
@@ -23,7 +30,6 @@ void Player::removeItem(const string& item) {
 }
 
 // CHECK IF PLAYER HAS AN ITEM
-
 bool Player::hasItem(const string& item) const {
     for (const string& currentItem : inventory) {
         if (currentItem == item) {
@@ -35,13 +41,13 @@ bool Player::hasItem(const string& item) const {
 }
 
 // SHOW INVENTORY
-
 void Player::showInventory() const {
     cout << "Inventory: ";
 
     if (inventory.empty()) {
         cout << "Empty";
-    } else {
+    }
+    else {
         for (size_t i = 0; i < inventory.size(); i++) {
             if (i > 0) {
                 cout << ", ";

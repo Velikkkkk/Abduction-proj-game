@@ -3,42 +3,36 @@
 
 #include <string>
 
-using namespace std;
-
-// CONCEPT 1: ABSTRACT CLASS
-// Base class for all game locations.
+// CONCEPT: ABSTRACT CLASS
+// Base interface for displaying game locations.
 class Location {
 protected:
-    string name;
-    string description;
+    std::string name;
 
 public:
-    Location(const string& name, const string& description);
+    explicit Location(const std::string& locationName);
+    std::string getName() const;
 
-    string getName() const;
-    string getDescription() const;
+    // Displays any location title without moving story text.
+    static void showLocationName(const std::string& title);
 
-    // Pure virtual method makes Location an abstract class.
+    // CONCEPT: POLYMORPHISM
+    // Derived locations provide their own display method.
     virtual void showLocation() const = 0;
-
     virtual ~Location() = default;
 };
 
-// CONCEPT 2: INHERITANCE
-// Forest inherits from Location.
+// CONCEPT: INHERITANCE
 class Forest : public Location {
 public:
     Forest();
-
     void showLocation() const override;
 };
 
-// CONCEPT 2: INHERITANCE
-// Booth inherits from Location.
+// CONCEPT: INHERITANCE
 class Booth : public Location {
 public:
     Booth();
-
     void showLocation() const override;
 };
 

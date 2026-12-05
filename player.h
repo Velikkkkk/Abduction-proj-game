@@ -14,12 +14,13 @@ private:
 public:
     int getHP() const;
 
+    // HEALTH SYSTEM
+    void loseHP();
+
+    // INVENTORY SYSTEM
     void addItem(const string& item);
-
     void removeItem(const string& item);
-
     bool hasItem(const string& item) const;
-
     void showInventory() const;
 };
 

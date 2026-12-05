@@ -1,28 +1,25 @@
 #include "Item.h"
 
-// Constructor
+// ITEM CONSTRUCTOR
 Item::Item(const string& name) {
     this->name = name;
 }
 
-// Returns item name
+// RETURNS ITEM NAME
 string Item::getName() const {
     return name;
 }
 
-// CONCEPT 4: OPERATOR OVERLOADING
+// CONCEPT: OPERATOR OVERLOADING
 
-// Equality comparison
 bool Item::operator==(const Item& other) const {
     return name == other.name;
 }
 
-// Inequality comparison
 bool Item::operator!=(const Item& other) const {
     return name != other.name;
 }
 
-// Alphabetical comparison
 bool Item::operator<(const Item& other) const {
     return name < other.name;
 }

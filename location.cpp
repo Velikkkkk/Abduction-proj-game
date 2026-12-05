@@ -1,45 +1,35 @@
 #include "Location.h"
 #include <iostream>
 
-// LOCATION
+using namespace std;
 
-Location::Location(const string& name, const string& description) {
-    this->name = name;
-    this->description = description;
+Location::Location(const string& locationName)
+    : name(locationName) {
 }
 
 string Location::getName() const {
     return name;
 }
 
-string Location::getDescription() const {
-    return description;
+// LOCATION NAME
+void Location::showLocationName(const string& title) {
+    cout << "\n================================\n";
+    cout << "          " << title << "\n";
+    cout << "================================\n";
 }
 
 // FOREST
-
-Forest::Forest()
-    : Location("FOREST", "[Forest entrance story ]") {
+Forest::Forest() : Location("FOREST") {
 }
 
 void Forest::showLocation() const {
-    cout << "\n================================\n";
-    cout << "              " << name << "\n";
-    cout << "================================\n";
-
-    cout << description << "\n\n";
+    showLocationName(name);
 }
 
 // BOOTH
-
-Booth::Booth()
-    : Location("BOOTH", "[Booth story ]") {
+Booth::Booth() : Location("BOOTH") {
 }
 
 void Booth::showLocation() const {
-    cout << "\n================================\n";
-    cout << "              " << name << "\n";
-    cout << "================================\n";
-
-    cout << description << "\n\n";
+    showLocationName(name);
 }
