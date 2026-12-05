@@ -1,3 +1,13 @@
+/*
+ * Project: Happiest Day
+ * Author: Elizaveta gamerova
+ *
+ * Description:
+ * Declares the Item class.
+ * Represents game items and provides three
+ * overloaded comparison operators.
+ */
+
 #ifndef ITEM_H
 #define ITEM_H
 
