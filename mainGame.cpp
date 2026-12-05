@@ -1,3 +1,10 @@
+/*
+ * Project: Happiest Day
+ * Author: Elizaveta gamerova
+ *
+ * Description:
+ * Creates a MainGame object and starts the game.
+ */
 
 #include "MainGame.h"
 
