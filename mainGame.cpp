@@ -17,7 +17,6 @@ int MainGame::getChoice() {
         cin.ignore(numeric_limits<streamsize>::max(), '\n');
         return -1;
     }
-1
     return choice;
 }
 
@@ -181,6 +180,9 @@ void MainGame::firstForest() {
             cout << "Be more careful next time.\n";
             cout << "Danya just shrugs.\n";
             player.loseHP();
+            player.addItem("Spider");
+            cout << "\n[You caught the Spider!]\n";
+            cout << "[+ Spider]\n\n";
             forestStage = 3;
         } else if (choice == 2) {
             cout << "\n[You walk away from the note, deciding that plot details are silly.]\n";
