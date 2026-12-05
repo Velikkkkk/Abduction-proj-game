@@ -1,3 +1,13 @@
+/*
+ * Project: Happiest Day
+ * Author: Elizaveta Gamerova
+ *
+ * Description:
+ * Declares the Player class.
+ * Stores the player's health and inventory
+ * and provides methods to manage them.
+ */
+
 #ifndef PLAYER_H
 #define PLAYER_H
 
