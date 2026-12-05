@@ -1,3 +1,13 @@
+/*
+ * Project: Happiest Day
+ * Author: Elizaveta gamerova
+ *
+ * Description:
+ * Implements the Player class methods.
+ * Handles health reduction, adding and
+ * removing items, and displaying inventory.
+ */
+
 #include "Player.h"
 #include <iostream>
 
