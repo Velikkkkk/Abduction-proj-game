@@ -1,3 +1,16 @@
+/*
+ * Project: Happiest Day
+ * Author: Elizaveta Gamerova
+ *
+ * Description:
+ * Implements location constructors and methods.
+ * Displays location names and overrides
+ * virtual methods for Forest and Booth.
+ *
+ * Concepts:
+ * Inheritance and Polymorphism
+ */
+
 #include "Location.h"
 #include <iostream>
 
