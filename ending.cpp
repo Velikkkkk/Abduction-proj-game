@@ -1,3 +1,12 @@
+/*
+ * Project: Happiest Day
+ * Author: Elizaveta Gamerova
+ *
+ * Description:
+ * Implements the three game endings.
+ * Displays different outcomes based on
+ * the player's decisions during the story.
+ */
 
 #include "Ending.h"
 #include <iostream>
